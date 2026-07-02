@@ -5,7 +5,7 @@ import {
   TrendingUp, X, ChevronRight, RefreshCw, Trash2
 } from 'lucide-react';
 
-const API_BASE = '/api';
+const API_BASE = 'https://last-mile-delivery-tracker-production-1fb7.up.railway.app/api';
 
 export default function App() {
   const [token, setToken] = useState(localStorage.getItem('token') || '');

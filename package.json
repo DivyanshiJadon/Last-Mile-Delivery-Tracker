@@ -1,0 +1,14 @@
+{
+  "name": "delivery-tracker-root",
+  "version": "1.0.0",
+  "description": "Last-Mile Delivery Tracker - Monorepo Root",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev",
+    "zip": "node zip_project.js"
+  },
+  "devDependencies": {
+    "archiver": "^6.0.1"
+  }
+}
